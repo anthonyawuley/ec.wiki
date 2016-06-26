@@ -36,7 +36,8 @@ initial-chromosome-size                = 280
 * replacement-operation                = ec.operator.operations.replacement.Generational
 * replacement-operation                = ec.operator.operations.replacement.SteadyState
 
-* # SteadyState Replacement Parameters (select one)
+SteadyState Replacement Parameters (select one)
+
 * steady-state-replacement             = ec.operator.operations.replacement.steadystate.ReverseTournamentWorst
 * steady-state-replacement             = ec.operator.operations.replacement.steadystate.Worst
 * steady-state-replacement             = ec.operator.operations.replacement.steadystate.Nearest
