@@ -5,7 +5,6 @@ This are additional parameters that will be needed for setting up ALPS
 **GENERAL parameters [Use number of generations or number of evaluations]**
 * generations                           = 1000
 * evaluations                           = 1000000
-* #population size per layer
 * population-size                       = 50
 
 **ALPS configuration**
@@ -13,23 +12,17 @@ This are additional parameters that will be needed for setting up ALPS
 * alps-number-of-layers                 = 5
 * alps-selection-pressure               = 0.8
 * alps-ss-selection-pressure            = 1.0
+* #(select one)
 * alps-aging-scheme                    = ec.algorithms.alps.agingscheme.Polynomial
-* #or
 * alps-aging-scheme                    = ec.algorithms.alps.agingscheme.exponential
-* #or
 * alps-aging-scheme                     = ec.algorithms.alps.agingscheme.Linear
-* #or
 * alps-aging-scheme                    = ec.algorithms.alps.agingscheme.Fibonacci
 
-**LAYER Replacement Strategy**
+**LAYER Replacement Strategy (select one)**
 * alps-replacement-strategy            = ec.algorithms.alps.replacement.age.Worst
-* #or
 * alps-replacement-strategy            = ec.algorithms.alps.replacement.age.Nearest
-* #or
 * alps-replacement-strategy             = ec.algorithms.alps.replacement.age.ReverseTournamentWorst
-* #or
-* alps-replacement-strategy             = ec.algorithms.alps.replacement.age.ReverseTournamentNearest **prefered**
-* #or
+* alps-replacement-strategy             = ec.algorithms.alps.replacement.age.ReverseTournamentNearest
 * alps-replacement-strategy             = ec.algorithms.alps.replacement.age.Random
 
 
