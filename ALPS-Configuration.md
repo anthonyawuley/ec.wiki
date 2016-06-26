@@ -32,20 +32,14 @@ initial-chromosome-size                = 280
 **EC Main Class**
 * main-class                           = ec.algorithms.alps.system.Engine
 
-**REPLACEMENT Strategy**
+**REPLACEMENT Operator (select one)**
 * replacement-operation                = ec.operator.operations.replacement.Generational
-* #or
 * replacement-operation                = ec.operator.operations.replacement.SteadyState
 
-When using Steady State Replacement, additional paraemters such as these will be needed
-
-* steady-state-replacement             = ec.operator.operations.replacement.steadystate.ReverseTournamentWorst **prefered**
-* #or
-* steady-state-replacement              = ec.operator.operations.replacement.steadystate.Worst
-* #or
-* steady-state-replacement              = ec.operator.operations.replacement.steadystate.Nearest
-* #or
-* steady-state-replacement              = ec.operator.operations.replacement.steadystate.ReverseTournamentNearest
-* #or
-* steady-state-replacement              = ec.operator.operations.replacement.steadystate.Random
+* # SteadyState Replacement Parameters (select one)
+* steady-state-replacement             = ec.operator.operations.replacement.steadystate.ReverseTournamentWorst
+* steady-state-replacement             = ec.operator.operations.replacement.steadystate.Worst
+* steady-state-replacement             = ec.operator.operations.replacement.steadystate.Nearest
+* steady-state-replacement             = ec.operator.operations.replacement.steadystate.ReverseTournamentNearest
+* steady-state-replacement             = ec.operator.operations.replacement.steadystate.Random
  
